@@ -864,7 +864,7 @@ export default function App() {
       <header className="relative mx-auto flex max-w-5xl flex-col items-center justify-center px-4 pt-14 pb-8 md:pt-20 md:pb-12">
         <h1
           aria-label="Karim Magdy"
-          className="relative z-10 whitespace-nowrap text-center font-['Syne','Space_Grotesk',sans-serif] text-[clamp(1.45rem,6.2vw,5.8rem)] leading-none font-extrabold tracking-[-0.03em] text-[#f2ede4]"
+          className="relative z-10 whitespace-nowrap text-center font-['Space_Grotesk',sans-serif] text-[clamp(1.8rem,5.5vw,4.5rem)] leading-none font-bold tracking-[-0.02em] text-[#f2ede4]"
         >
           {heroName.split('').map((char, idx) => (
             <MagneticLetter
