@@ -257,8 +257,8 @@ function KarimFigurineSVG({ mode = 'idle', reduced = false }) {
 
   return (
     <svg
-      width="35"
-      height="58"
+      width="55"
+      height="78"
       viewBox="0 0 56 78"
       fill="none"
       xmlns="http://www.w3.org/2000/svg"
